@@ -85,6 +85,8 @@ const t = {
       text: "Реальні відгуки клієнтів Tensor Ukraine. Нижче — відеовідгуки від майстрів, астрологів та звичайних людей, які вже використовують тензорні вироби.",
       cta: "Дивитися всі відгуки в Telegram",
       video: "Відеовідгук",
+      textHeading: "Текстові відгуки від клієнтів",
+      listenAudio: "Послухати в Telegram",
     },
     order: {
       eyebrow: "Замовлення",
@@ -103,13 +105,15 @@ const t = {
       wait: "Зачекайте кілька секунд перед повторною відправкою.",
       sent: "Відкриваю Telegram з підготовленим повідомленням…",
     },
-    faq: { title: "Часті питання" },
+    faq: { title: "Часті питання", eyebrow: "FAQ" },
     footer: {
       text: "Авторські тензорні вироби, консультації, відео та матеріали для усвідомленого вибору.",
       contacts: "Контакти",
       disclaimerTitle: "Важливо",
       disclaimer:
         "Матеріали сайту мають інформаційний характер і не є медичною діагностикою або заміною консультації лікаря. Опис ефектів базується на матеріалах виробника та відгуках користувачів.",
+      privacy: "Політика конфіденційності",
+      offer: "Публічна оферта",
     },
     sticky: "Написати в Telegram",
     master: {
@@ -216,6 +220,8 @@ Object.assign(t.ru, JSON.parse(JSON.stringify(t.uk)), {
     text: "Реальные отзывы клиентов Tensor Ukraine. Ниже — видеоотзывы от мастеров, астрологов и обычных людей, которые уже используют тензорные изделия.",
     cta: "Смотреть все отзывы в Telegram",
     video: "Видеоотзыв",
+    textHeading: "Текстовые отзывы клиентов",
+    listenAudio: "Послушать в Telegram",
   },
   order: {
     eyebrow: "Заказ",
@@ -234,12 +240,15 @@ Object.assign(t.ru, JSON.parse(JSON.stringify(t.uk)), {
     wait: "Подождите несколько секунд перед повторной отправкой.",
     sent: "Открываю Telegram с подготовленным сообщением…",
   },
+  faq: { title: "Частые вопросы", eyebrow: "FAQ" },
   footer: {
     text: "Авторские тензорные изделия, консультации, видео и материалы для осознанного выбора.",
     contacts: "Контакты",
     disclaimerTitle: "Важно",
     disclaimer:
       "Материалы сайта носят информационный характер и не являются медицинской диагностикой или заменой консультации врача. Описание эффектов основано на материалах производителя и отзывах пользователей.",
+    privacy: "Политика конфиденциальности",
+    offer: "Публичная оферта",
   },
   sticky: "Написать в Telegram",
   master: {
@@ -341,6 +350,8 @@ Object.assign(t.en, JSON.parse(JSON.stringify(t.uk)), {
     text: "Real reviews from Tensor Ukraine clients. Below are video testimonials from practitioners, astrologers and everyday users of tensor products.",
     cta: "See all reviews on Telegram",
     video: "Video testimonial",
+    textHeading: "Text reviews from clients",
+    listenAudio: "Listen on Telegram",
   },
   order: {
     eyebrow: "Order",
@@ -359,12 +370,15 @@ Object.assign(t.en, JSON.parse(JSON.stringify(t.uk)), {
     wait: "Please wait a few seconds before sending again.",
     sent: "Opening Telegram with a prepared message…",
   },
+  faq: { title: "Frequently asked questions", eyebrow: "FAQ" },
   footer: {
     text: "Handcrafted tensor products, consultations, videos and educational materials for a conscious choice.",
     contacts: "Contacts",
     disclaimerTitle: "Important",
     disclaimer:
       "The materials on this website are informational and are not medical diagnosis or a substitute for a doctor’s consultation. Effects are described according to maker materials and user feedback.",
+    privacy: "Privacy Policy",
+    offer: "Public Offer",
   },
   sticky: "Message on Telegram",
   master: {
@@ -462,6 +476,8 @@ Object.assign(t.ja, JSON.parse(JSON.stringify(t.en)), {
     text: "Tensor Ukraineのお客様からの実際のレビュー。以下は施術者、占星術師、一般ユーザーからの動画レビューです。",
     cta: "Telegramで全レビューを見る",
     video: "動画レビュー",
+    textHeading: "お客様からのテキストレビュー",
+    listenAudio: "Telegramで聴く",
   },
   order: {
     eyebrow: "注文",
@@ -480,12 +496,15 @@ Object.assign(t.ja, JSON.parse(JSON.stringify(t.en)), {
     wait: "再送信する前に数秒お待ちください。",
     sent: "作成済みメッセージでTelegramを開きます…",
   },
+  faq: { title: "よくある質問", eyebrow: "FAQ" },
   footer: {
     text: "手作りテンソル製品、相談、動画、意識的な選択のための情報資料。",
     contacts: "連絡先",
     disclaimerTitle: "重要",
     disclaimer:
       "本サイトの内容は情報提供であり、医療診断や医師の相談の代替ではありません。効果の説明は製作者資料とユーザーの声に基づきます。",
+    privacy: "プライバシーポリシー",
+    offer: "公開オファー",
   },
   sticky: "Telegramで連絡",
   master: {
@@ -1312,6 +1331,7 @@ const data = {
     {
       name: "Катерина",
       handle: "@Katerina_beautycolorist",
+      audio: "https://t.me/tensorUkraineOtziv/322",
       ru: "Неделю назад сняла гипс с ноги после перелома. Нога болела весь день. Решила одеть кольцо 144. Я в шоке — боль прошла и я даже могу пальцами пошевелить. Как это возможно, не понимаю, но это чудо какое-то 👍",
       uk: "Тиждень тому зняла гіпс з ноги після перелому. Нога боліла весь день. Вирішила одягнути кільце 144. Я в шоці — біль пройшов і я навіть можу пальцями поворухнути. Як це можливо, не розумію, але це якесь диво 👍",
       en: "I removed the cast from my foot after a fracture a week ago. The leg ached all day. I decided to put on the 144 ring. I'm in shock \u2014 the pain is gone and I can even wiggle my toes. How is this possible, I don't understand, but it's a miracle \ud83d\udc4d",
@@ -1320,6 +1340,7 @@ const data = {
     {
       name: "Марина М.",
       handle: "",
+      audio: "https://t.me/tensorUkraineOtziv/324",
       ru: "У меня 8-ки. Первый вечер — захотелось спать, заснула легко, снились сны, которые помнила утром (раньше такого не было). Прикладывала 144 к суставам — боль от пяточной шпоры и зубная боль прошли. На работу ношу с собой — защищаюсь от отрицательных энергий.",
       uk: "У мене 8-ки. Перший вечір — захотілося спати, заснула легко, снилися сни, які пам’ятала вранці (раніше такого не було). Прикладала 144 до суглобів — біль від п’яткової шпори та зубний біль пройшли. На роботу ношу з собою.",
       en: "I have the 8-strand set. First evening \u2014 felt sleepy, fell asleep easily, had dreams I remembered in the morning (never happened before). Applied the 144 ring to joints \u2014 heel spur pain and toothache went away. I carry it to work for energy protection.",
@@ -1328,6 +1349,7 @@ const data = {
     {
       name: "Виви",
       handle: "",
+      audio: "https://t.me/tensorUkraineOtziv/326",
       ru: "Последние 30 лет головную боль без таблеток снять не получалось. Три раза надевала кольца при сильной боли — проходила за 10–15 минут. Одна из них была сегодня в 5 утра — просто положила 144 и 177 на лицо, и через 10 минут боль утихла. В шоке от результата.",
       uk: "Останні 30 років головний біль без таблеток зняти не вдавалося. Тричі одягала кільця при сильному болю — проходив за 10–15 хвилин. Один раз сьогодні о 5 ранку — поклала 144 і 177 на обличчя, і за 10 хвилин біль стих. В шоці від результату.",
       en: "For the last 30 years I couldn't deal with headaches without pills. Three times I put on the rings during strong pain \u2014 gone in 10\u201315 minutes. One time today at 5am \u2014 just put 144 and 177 on my face, and in 10 minutes the pain eased. Shocked by the result.",
@@ -1336,6 +1358,7 @@ const data = {
     {
       name: "Ирина Н.",
       handle: "",
+      audio: "https://t.me/tensorUkraineOtziv/328",
       ru: "Межрёберная невралгия схватила — не вздохнуть, не повернуться. Обычно лечится 5 дней медикаментами. Приложила кольцо на 20 минут — боль начала стихать. Через 2 часа прошла полностью. Евгений, ещё раз моя благодарность за вашу работу \ud83d\ude4f",
       uk: "Схопила міжреберна невралгія — не вдихнути, не повернутися. Зазвичай лікується 5 днів медикаментами. Поклала кільце на 20 хвилин — біль почав стихати. Через 2 години пройшов повністю \ud83d\ude4f",
       en: "Intercostal neuralgia hit \u2014 couldn't breathe or turn. Usually takes 5 days of medication. Applied the ring for 20 minutes \u2014 pain started fading. Completely gone after 2 hours. Evgeniy, thank you so much for your work \ud83d\ude4f",
@@ -1344,6 +1367,7 @@ const data = {
     {
       name: "Светлана",
       handle: "",
+      audio: "https://t.me/tensorUkraineOtziv/330",
       ru: "Сон абсолютно спокойный — засыпаю и не слышу даже ночных сирен. Это просто чудо. Подъём лёгкий, нет усталости прошлого дня! Выхожу в город с кольцами — раньше без них возвращалась с ног валилась, сейчас чувствую себя отлично. Они работают на 1000%!",
       uk: "Сон абсолютно спокійний — засинаю і не чую навіть нічних сирен. Це просто диво. Підйом легкий, немає втоми минулого дня! Виходжу в місто з кільцями — раніше без них поверталася ледве на ногах, тепер почуваюся чудово. Вони працюють на 1000%!",
       en: "Sleep is absolutely peaceful \u2014 I fall asleep and don't even hear air raid sirens at night. It's a miracle. Wake up fresh, no leftover tiredness! I go out to the city with the rings \u2014 before I'd come home dead on my feet, now I feel great. They work 1000%!",
@@ -1364,23 +1388,31 @@ const productImages = [
   [
     "assets/articles/catalog-prices-properties-02.jpg",
     "assets/articles/medny_komplekt_8k_2.jpg",
+    "assets/articles/how-tensor-rings-help-01.jpg",
+    "assets/articles/how-tensor-rings-help-02.jpg",
   ],
   [
     "assets/articles/catalog-prices-properties-03.jpg",
     "assets/articles/how-to-choose-and-use-04.jpg",
+    "assets/articles/how-tensor-rings-help-03.jpg",
+    "assets/articles/how-tensor-rings-help-04.jpg",
   ],
   [
     "assets/articles/catalog-prices-properties-04.jpg",
     "assets/articles/how-to-choose-and-use-05.jpg",
+    "assets/articles/how-tensor-rings-help-05.jpg",
   ],
   [
     "assets/articles/catalog-prices-properties-05.jpg",
     "assets/articles/how-to-choose-and-use-06.jpg",
+    "assets/articles/how-tensor-rings-help-06.jpg",
   ],
   [
     "assets/articles/catalog-prices-properties-06.jpg",
     "assets/articles/catalog-prices-properties-07.jpg",
     "assets/articles/catalog-prices-properties-08.jpg",
+    "assets/articles/how-tensor-rings-help-07.jpg",
+    "assets/articles/how-tensor-rings-help-08.jpg",
   ],
   [
     "assets/articles/great-pyramid-18-strand-set-01.jpg",
@@ -1890,16 +1922,21 @@ function renderTextReviews() {
   if (!container) return;
   const reviews = data.textReviews;
   if (!reviews || !reviews.length) return;
+  const audioLabel = tr("reviews.listenAudio");
   container.innerHTML = reviews
     .map((r) => {
       const text = r[currentLang] || r.ru || r.uk || "";
       const handle = r.handle
         ? `<span class="review-handle">${safe(r.handle)}</span>`
         : "";
+      const audio = r.audio
+        ? `<a class="review-audio" href="${safe(r.audio)}" target="_blank" rel="noopener">🎧 ${safe(audioLabel)}</a>`
+        : "";
       return `<article class="text-review-card reveal">
         <p class="review-text">${safe(text)}</p>
         <footer class="review-author">
-          <strong>${safe(r.name)}</strong>${handle}
+          <div><strong>${safe(r.name)}</strong>${handle}</div>
+          ${audio}
         </footer>
       </article>`;
     })
