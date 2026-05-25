@@ -1,0 +1,11 @@
+/videos/
+*.mp4
+*.webm
+*.mov
+
+node_modules/
+dist/
+build/
+
+.env
+*.log

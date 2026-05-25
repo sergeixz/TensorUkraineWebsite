@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 900" role="img" aria-label="Braided tensor rings">
+  <defs>
+    <filter id="glow" x="-35%" y="-35%" width="170%" height="170%">
+      <feGaussianBlur stdDeviation="9" result="blur"/>
+      <feColorMatrix in="blur" type="matrix" values="1 0 0 0 0.95  0 1 0 0 0.64  0 0 1 0 0.22  0 0 0 0.78 0" result="warm"/>
+      <feMerge>
+        <feMergeNode in="warm"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <linearGradient id="gold" x1="120" y1="690" x2="730" y2="170" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#99612d"/>
+      <stop offset=".24" stop-color="#f2d28b"/>
+      <stop offset=".46" stop-color="#fff3b8"/>
+      <stop offset=".7" stop-color="#d9aa57"/>
+      <stop offset="1" stop-color="#f6d486"/>
+    </linearGradient>
+    <linearGradient id="silver" x1="160" y1="675" x2="700" y2="190" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#b7b8b1"/>
+      <stop offset=".25" stop-color="#fff8df"/>
+      <stop offset=".55" stop-color="#d8d4c2"/>
+      <stop offset=".8" stop-color="#fff3c3"/>
+      <stop offset="1" stop-color="#c9b072"/>
+    </linearGradient>
+    <linearGradient id="copper" x1="220" y1="680" x2="670" y2="230" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#8d4b28"/>
+      <stop offset=".3" stop-color="#efb574"/>
+      <stop offset=".55" stop-color="#a85f35"/>
+      <stop offset=".82" stop-color="#f0c184"/>
+      <stop offset="1" stop-color="#7b3f25"/>
+    </linearGradient>
+    <pattern id="braidWarm" width="30" height="18" patternUnits="userSpaceOnUse" patternTransform="rotate(-20)">
+      <path d="M-7 16 C2 1, 15 1, 24 16" fill="none" stroke="#fff1b8" stroke-width="4.5" stroke-linecap="round"/>
+      <path d="M6 17 C15 2, 28 2, 38 17" fill="none" stroke="#9e602d" stroke-width="3.5" stroke-linecap="round" opacity=".8"/>
+    </pattern>
+  </defs>
+  <rect width="900" height="900" fill="none"/>
+  <g filter="url(#glow)" transform="translate(16 -6)">
+    <ellipse cx="450" cy="455" rx="335" ry="210" transform="rotate(-28 450 455)" fill="none" stroke="url(#gold)" stroke-width="29" opacity=".98"/>
+    <ellipse cx="450" cy="455" rx="335" ry="210" transform="rotate(-28 450 455)" fill="none" stroke="url(#braidWarm)" stroke-width="20" opacity=".86"/>
+
+    <ellipse cx="450" cy="455" rx="280" ry="174" transform="rotate(-28 450 455)" fill="none" stroke="url(#silver)" stroke-width="25" opacity=".96"/>
+    <ellipse cx="450" cy="455" rx="280" ry="174" transform="rotate(-28 450 455)" fill="none" stroke="url(#braidWarm)" stroke-width="16" opacity=".62"/>
+
+    <ellipse cx="450" cy="455" rx="224" ry="137" transform="rotate(-28 450 455)" fill="none" stroke="url(#copper)" stroke-width="23" opacity=".96"/>
+    <ellipse cx="450" cy="455" rx="224" ry="137" transform="rotate(-28 450 455)" fill="none" stroke="url(#braidWarm)" stroke-width="15" opacity=".76"/>
+
+    <ellipse cx="450" cy="455" rx="150" ry="92" transform="rotate(-28 450 455)" fill="none" stroke="url(#gold)" stroke-width="20" opacity=".98"/>
+    <ellipse cx="450" cy="455" rx="150" ry="92" transform="rotate(-28 450 455)" fill="none" stroke="url(#braidWarm)" stroke-width="13" opacity=".82"/>
+  </g>
+</svg>

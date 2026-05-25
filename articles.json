@@ -1,0 +1,74 @@
+[
+  {
+    "slug": "what-is-tensor-ring",
+    "url": "https://telegra.ph/CHto-takoe-tenzornoe-kolco-04-22",
+    "title": "Что такое тензорные кольца?",
+    "description": "Подробное объяснение тензорных колец, сакральных мер, принципов действия, истории технологии и условий корректной работы.",
+    "category": "Основы",
+    "local": "articles/what-is-tensor-ring.html",
+    "image": "../assets/articles/what-is-tensor-ring-01.jpg"
+  },
+  {
+    "slug": "how-to-choose-and-use",
+    "url": "https://telegra.ph/Kak-podobrat-i-ispolzovat-tenzornye-kolca-11-26",
+    "title": "Как подобрать и использовать тензорные кольца",
+    "description": "Практическое руководство по выбору комплектов 8-к, 9-к, нейзильбера, Галактики, Black Cubit, 333 МГц и сценариям применения.",
+    "category": "Подбор",
+    "local": "articles/how-to-choose-and-use.html",
+    "image": "../assets/articles/how-to-choose-and-use-01.jpg"
+  },
+  {
+    "slug": "catalog-prices-properties",
+    "url": "https://telegra.ph/Asortiment-stoimost-opisanie-01-01",
+    "title": "Ассортимент, стоимость и свойства",
+    "description": "Каталог изделий Tensor Ukraine: комплекты основных сакральных мер, Галактика, 18-жильная линейка, гармонизаторы, кулоны и браслеты.",
+    "category": "Каталог",
+    "local": "articles/catalog-prices-properties.html",
+    "image": "../assets/articles/catalog-prices-properties-01.jpg"
+  },
+  {
+    "slug": "order-payment-delivery",
+    "url": "https://telegra.ph/Zakaz-oplata-dostavka-yu-08-22",
+    "title": "Заказ, оплата и доставка",
+    "description": "Условия заказа, оплаты, изготовления, доставки, обработки медных изделий, проверки, чистки и активации перед отправкой.",
+    "category": "Заказ",
+    "local": "articles/order-payment-delivery.html",
+    "image": "../assets/articles/order-payment-delivery-01.jpg"
+  },
+  {
+    "slug": "great-pyramid-18-strand-set",
+    "url": "https://telegra.ph/Prodvinutaya-18-i-zhilnaya-linejka-Velikoj-Piramidy-05-02",
+    "title": "Усиленный 18-жильный комплект Великой Пирамиды",
+    "description": "Black Cubit, набор Целитель Sacred + Royal, свойства 18-жильного комплекта, сценарии использования и стоимость.",
+    "category": "18-жильная линейка",
+    "local": "articles/great-pyramid-18-strand-set.html",
+    "image": "../assets/articles/great-pyramid-18-strand-set-01.jpg"
+  },
+  {
+    "slug": "space-tensor-harmonizer",
+    "url": "https://telegra.ph/Prostranstvennyj-tenzornyj-garmonizator-04-26",
+    "title": "Пространственный тензорный гармонизатор",
+    "description": "Гармонизаторы 144 и 177 МГц для пространства, сна, медитаций, эмоционального фона и гармонизации помещения.",
+    "category": "Гармонизаторы",
+    "local": "articles/space-tensor-harmonizer.html",
+    "image": "../assets/articles/space-tensor-harmonizer-01.jpg"
+  },
+  {
+    "slug": "pendant-and-galactic-harmonizer",
+    "url": "https://telegra.ph/Kulon-i-Galakticheskij-garmonizator-08-22",
+    "title": "Энергетический кулон и Галактический гармонизатор",
+    "description": "Описание кулона 764 МГц, Галактического гармонизатора человека, отличий меди и нейзильбера, сценариев применения.",
+    "category": "Кулоны и гармонизаторы",
+    "local": "articles/pendant-and-galactic-harmonizer.html",
+    "image": "../assets/articles/pendant-and-galactic-harmonizer-01.jpg"
+  },
+  {
+    "slug": "emf-5g-magnetic-storms-protection",
+    "url": "https://telegra.ph/EHLEKTROMAGNITNOE-IZLUCHENIE-TEHNOLOGII-5G-KAK-ZASHCHITIT-SEBYA---TENZORNYE-KOLCA-05-21",
+    "title": "Электромагнитное излучение, 5G и магнитные бури",
+    "description": "Материал о влиянии ЭМИ, 5G, магнитных бурь и заявленном применении тензорных колец как демодуляторов сигнала.",
+    "category": "ЭМИ и защита",
+    "local": "articles/emf-5g-magnetic-storms-protection.html",
+    "image": "../assets/articles/emf-5g-magnetic-storms-protection-01.jpg"
+  }
+]
